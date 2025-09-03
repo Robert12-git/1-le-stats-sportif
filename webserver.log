@@ -1,0 +1,575 @@
+[2024-04-14T20:12:09] INFO [werkzeug._log:96] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[2024-04-14T20:12:09] INFO [werkzeug._log:96] [33mPress CTRL+C to quit[0m
+[2024-04-14T20:12:20] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 1
+[2024-04-14T20:12:20] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:20] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:20] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:20] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:20] "GET /api/get_results/1 HTTP/1.1" 200 -
+[2024-04-14T20:12:20] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:20] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:20] "GET /api/get_results/1 HTTP/1.1" 200 -
+[2024-04-14T20:12:20] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 2
+[2024-04-14T20:12:20] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:20] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:20] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:20] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:20] "GET /api/get_results/2 HTTP/1.1" 200 -
+[2024-04-14T20:12:20] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:20] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:20] "GET /api/get_results/2 HTTP/1.1" 200 -
+[2024-04-14T20:12:20] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 3
+[2024-04-14T20:12:20] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:20] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:20] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:20] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:20] "GET /api/get_results/3 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/3 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 4
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/4 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/4 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 5
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/5 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/5 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 6
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/6 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 7
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/7 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 8
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/8 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.best5_request:143] best5_request created added task in threadpool with job_id 9
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "POST /api/best5 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/9 HTTP/1.1" 200 -
+[2024-04-14T20:12:21] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:21] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:21] "GET /api/get_results/9 HTTP/1.1" 200 -
+[2024-04-14T20:12:22] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 10
+[2024-04-14T20:12:22] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:22] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:22] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:22] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:22] "GET /api/get_results/10 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/10 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 11
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/11 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/11 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 12
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/12 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 13
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/13 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/13 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 14
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/14 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 15
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/15 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/15 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 16
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/16 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 17
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/17 HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.diff_from_mean_request:248] diff_from_mean_request created added task in threadpool with job_id 18
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "POST /api/diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:23] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:23] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:23] "GET /api/get_results/18 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/18 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 19
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/19 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 20
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/20 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 21
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/21 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 22
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/22 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 23
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/23 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 24
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/24 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 25
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/25 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 26
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/26 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.global_mean_request:213] global_mean_request created added task in threadpool with job_id 27
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/global_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/27 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 28
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/28 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/28 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 29
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/29 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/29 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 30
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/30 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/30 HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 31
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:24] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:24] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:24] "GET /api/get_results/31 HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "GET /api/get_results/31 HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 32
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "GET /api/get_results/32 HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "GET /api/get_results/32 HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 33
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "GET /api/get_results/33 HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "GET /api/get_results/33 HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 34
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "GET /api/get_results/34 HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "GET /api/get_results/34 HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 35
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:25] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:25] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:25] "GET /api/get_results/35 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/35 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.mean_by_category_request:318] mean_by_category_request created added task in threadpool with job_id 36
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "POST /api/mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/36 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/36 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 37
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/37 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 38
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/38 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/38 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 39
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/39 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 40
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/40 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/40 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 41
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/41 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 42
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/42 HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 43
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:26] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:26] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:26] "GET /api/get_results/43 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/43 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 44
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/44 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 45
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/45 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 46
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/46 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 47
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/47 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 48
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/48 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 49
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/49 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 50
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/50 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 51
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/51 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 52
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/52 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/52 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 53
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/53 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/53 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 54
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/54 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/54 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 55
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/55 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_diff_from_mean_request:283] state_diff_from_mean_request created added task in threadpool with job_id 56
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_diff_from_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/56 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 57
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/57 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 58
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/58 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 59
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/59 HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 60
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:27] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:27] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:27] "GET /api/get_results/60 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/60 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 61
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/61 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 62
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/62 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/62 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 63
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/63 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 64
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/64 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/64 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 65
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/65 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 66
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/66 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 67
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/67 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 68
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/68 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/68 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 69
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/69 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 70
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/70 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/70 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 71
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "GET /api/get_results/71 HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 72
+[2024-04-14T20:12:28] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:28] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:28] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/72 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 73
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/73 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/73 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 74
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/74 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 75
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/75 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.state_mean_request:107] state_mean_request created added task in threadpool with job_id 76
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "POST /api/state_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/76 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 77
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/77 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/77 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 78
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/78 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/78 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 79
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/79 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/79 HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 80
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:29] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:29] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:29] "GET /api/get_results/80 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/80 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 81
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/81 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/81 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 82
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/82 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/82 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 83
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/83 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/83 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 84
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/84 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/84 HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 85
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:30] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:30] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:30] "GET /api/get_results/85 HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "GET /api/get_results/85 HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 86
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "GET /api/get_results/86 HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "GET /api/get_results/86 HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 87
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "GET /api/get_results/87 HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "GET /api/get_results/87 HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 88
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "GET /api/get_results/88 HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "GET /api/get_results/88 HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 89
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:31] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:31] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:31] "GET /api/get_results/89 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/89 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 90
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/90 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/90 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 91
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/91 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/91 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 92
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/92 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/92 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 93
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/93 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/93 HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 94
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:32] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:32] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:32] "GET /api/get_results/94 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/94 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 95
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/95 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/95 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.state_mean_by_category_request:353] state_mean_by_category_request created added task in threadpool with job_id 96
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/state_mean_by_category HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/96 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/96 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 97
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/97 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 98
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/98 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 99
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/99 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/99 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 100
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/100 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 101
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/101 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 102
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/102 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 103
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/103 HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 104
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:33] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:33] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:33] "GET /api/get_results/104 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/104 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.states_mean_request:73] states_mean_request created added task in threadpool with job_id 105
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/states_mean HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/105 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 106
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/106 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 107
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/107 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 108
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/108 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 109
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/109 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/109 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 110
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/110 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/110 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 111
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/111 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/111 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 112
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/112 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 113
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:40] Job still running
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/113 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/113 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.worst5_request:178] worst5_request created added task in threadpool with job_id 114
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "POST /api/worst5 HTTP/1.1" 200 -
+[2024-04-14T20:12:34] INFO [app.routes.get_response:36] Job is done, showing info to user
+[2024-04-14T20:12:34] INFO [werkzeug._log:96] 127.0.0.1 - - [14/Apr/2024 23:12:34] "GET /api/get_results/114 HTTP/1.1" 200 -

@@ -1,0 +1,73 @@
+Nume: Mazilu Gabriela
+Grupă: 334AA
+
+# Tema 1
+#### Este recomandat să folosiți diacritice. Se poate opta și pentru realizarea în limba engleză. 
+
+Organizare
+-
+1. Explicație pentru soluția aleasă:
+
+    Implementarea serverului se bazeaza pe implementarea ThreadPool-ului in care cream
+mai multe thread-uri pe care le lasam sa functioneze in gol, ele incercand constant sa obtina
+dintro coada task-uri pe care sa le execute. ThreadPool-ul si clasa pentru Task-uri sunt
+implementate generic, astfel incat sa accepte orice tip de metoda pe care sa o execute
+si oricati parametri.
+    Ulterior, avem clasa utilitara DataIngestor care se ocupa de citirea
+fisierului csv si stocarea temporara a informatiei acestuia pentru a putea efectua
+procesarea de informatie corespunzator tipului de request ce a avut loc catre server.
+In plus, pentru fiecare tip de request avem o metoda utilitara care filtreaza informatia din csv
+si o sorteaza in functie de necesitati, dupa care informatia este returnata sub forma de json.
+Ce este de mentionat in aceasta clasa este faptul ca lucram cu DataFrame, o clasa din modulul
+pandas ce ne permite sa facem formatari si filtrari de date mult mai usor, mai ales avand
+un set foarte mare de date. Functiile principale utilizate au fost orderBy, mean si filter.
+    In cadrul fisierului routes.py avem definit intregul sistem de endpoint-uri al serverului.
+Pentru request-urile principale ce ofera informatie catre utilizator tot ce facem e sa trimitem
+la ThreadPool semnal ca vrem sa mai adaugam un task, oferind informatiile necesare cum ar fi
+job_id-ul, intrebarea ce a fost primita pe request si eventual tara in functie de tipul intrebarii.
+In rest, pentru celelalte request-uri, folosim ori countere pentru a determina de exemplu numarul
+de job-uri ce ruleaza simultan, ori o lista de dictionare in care stocam job-urile ce au fost
+procesate, job-urile ce sunt procesate in continuare si informatia obtinuta in urma rularii
+fiecaruia dintre acestea. Request-ul graceful_shutdown_request apeleaza metoda de close a
+ThreadPool-ului si trimite semnal catre toate thread-urile sa isi incheie procesarea
+curenta si dupa sa inchida serviciile, dand join.
+    Ca sa garantam ca facem request-uri doar cand avem serverul deschis si ThreadPool-ul
+functional, in routes.py avem variabila globala shutdown_flag = threading.Event()
+care ne ajuta atat la sincronizare cat si sa nu mai facem request-uri daca acest flag
+ajunge sa fie setat. In plus, pentru a ne asigura ca counter-ul de job-uri curent
+active face numaratorile corespunzator, toate thread-urile au acces la o variabila
+globala lock = Lock() ce joaca rol de mutex si ne ajuta in a face sincronizarea
+thread-urilor, evitand posibilitatea de suprascriere in memorie a aceleiasi valori.
+
+Implementare
+-
+
+* De specificat dacă întregul enunț al temei e implementat
+    - toate request-urile au fost implementate, checker-ul local trece toate testele
+    - au fost facute log-uri, fisierul de log webserver.log fiind configurat
+    - nu s-au implementat teste unitare
+
+* Dacă există funcționalități extra, pe lângă cele din enunț - descriere succintă + motivarea lor
+    - TaskRunner este implementat generic impreuna cu ThreadPool-ul pentru a garanta
+abstractizarea si scalabilitatea implementarii
+    - am folosit clasa DataFrame ca sa prelucrez informatia din csv intrucat venea deja
+cu foarte multe functii care s-au pliat foarte bine pe cerinta (ex: filter, orderBy,
+to_json, mean - asta chiar mi-a folosit fiindca puteam deja sa fac media aritmetica)
+
+Resurse utilizate
+
+* Resurse utilizate - toate resursele publice de pe internet/cărți/code snippets, chiar dacă sunt laboratoare de ASC
+
+https://docs.python.org/3/library/logging.handlers.html#logging.handlers.RotatingFileHandler
+https://docs.python.org/3/library/logging.html
+https://docs.python.org/3/howto/logging.html
+https://www.digitalocean.com/community/tutorials/average-of-list-in-python
+https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sort_values.html
+https://pandas.pydata.org/docs/reference/frame.html
+https://www.geeksforgeeks.org/with-statement-in-python/
+https://pylint.readthedocs.io/en/latest/user_guide/messages/convention/missing-function-docstring.html
+https://www.geeksforgeeks.org/convert-json-to-dictionary-in-python/
+https://stackoverflow.com/questions/2733813/iterating-through-a-json-object
+https://www.educative.io/answers/how-to-delete-a-column-in-pandas
+https://www.edlitera.com/blog/posts/pandas-add-rename-remove-columns
+https://ocw.cs.pub.ro/courses/asc/laboratoare/03
